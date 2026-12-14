@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Customer Data Management (Oracle Cloud CX)](https://oracle.com)**  
-
-  Enterprise master customer data management cloud unifying B2B/B2C account hierarchies, AI-driven duplicate resolution, address cleansing, and cross-application profile governance.
-
-
-
-- **[Twilio Segment](https://segment.com)**  
-
-  Leading cloud Customer Data Platform (CDP) collecting real-time web, mobile, and server events, enforcing Tracking Plan schemas, and routing unified profiles to 400+ destinations.
-
-
-
-- **[Tealium AudienceStream & EventStream](https://tealium.com)**  
-
-  Enterprise real-time CDP and tag/event management platform featuring patented visitor stitching, consent enforcement, and low-latency omnichannel activation.
-
-
-
-- **[Reltio Connected Data Platform](https://reltio.com)**  
-
-  Cloud-native, multi-domain Master Data Management (MDM) platform delivering real-time entity resolution, graph relationships, and golden customer records at enterprise scale.
-
-
-
-- **[Informatica Intelligent MDM & Customer 360](https://informatica.com)**  
-
-  AI-powered enterprise master data management suite unifying customer data governance, hierarchy management, survivorship rules, and data quality across hybrid clouds.
-
-
-
-- **[Treasure Data](https://treasuredata.com)**  
-
-  Enterprise Customer Data Cloud uniting batch and streaming ingestion, probabilistic/deterministic identity resolution, predictive AI scoring, and journey orchestration.
-
-
-
-- **[Amperity](https://amperity.com)**  
-
-  AI-powered enterprise CDP specializing in patented machine-learning identity resolution (`AmpID`) to stitch messy retail, hospitality, and consumer records into unified profiles.
-
-
-
-- **[mParticle](https://mparticle.com)**  
-
-  Mobile-first enterprise customer data infrastructure platform providing real-time event validation, identity management (`IDSync`), and audience segmentation.
-
-
-
-- **[RudderStack Cloud](https://rudderstack.com)**  
-
-  Warehouse-native Customer Data Platform streaming real-time behavioral events into Snowflake, Databricks, and BigQuery alongside identity stitching and Reverse ETL.
-
-
-
-- **[Hightouch](https://hightouch.com)**  
-
-  Composable CDP and Reverse ETL leader syncing modeled customer profiles, audiences, and real-time events directly from cloud data warehouses into CRM and ad platforms.
+| Product | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| --- | --- | --- | --- | --- |
+| **[Oracle Customer Data Management (Oracle Cloud CX)](https://oracle.com)** | Enterprise master customer data management cloud unifying B2B/B2C account hierarchies, AI-driven duplicate resolution, address cleansing, and cross-application profile governance. | Enterprise quote-based (typically $200,000+/year for enterprise CX/CDM suites) | No direct CX/CDM free trial; OCI Free Tier offers $300 in cloud credits for 30 days plus Always Free baseline compute/DB | ~$270B–$303B market cap ($71.8B TTM revenue) |
+| **[Twilio Segment](https://segment.com)** | Leading cloud Customer Data Platform (CDP) collecting real-time web, mobile, and server events, enforcing Tracking Plan schemas, and routing unified profiles to 400+ destinations. | $120/month (Team Plan, includes 10,000 MTUs/month) | Free forever Developer Plan: up to 1,000 MTUs/month and 2 sources; Team Plan includes 14-day free trial | ~$25.6B–$29.2B market cap ($5.83B TTM revenue) |
+| **[Informatica Intelligent MDM & Customer 360](https://informatica.com)** | AI-powered enterprise master data management suite unifying customer data governance, hierarchy management, survivorship rules, and data quality across hybrid clouds. | $200,000+/year for enterprise MDM/Customer 360 (~$130,000+/year baseline IDMC IPU allocation) | No direct MDM/360 free trial; 14-day free trial for generic cloud integration and Free Data Loader utility | ~$7.5B–$7.8B market cap ($1.68B TTM revenue) |
+| **[Hightouch](https://hightouch.com)** | Composable CDP and Reverse ETL leader syncing modeled customer profiles, audiences, and real-time events directly from cloud data warehouses into CRM and ad platforms. | ~$350–$1,000+/month (Self-serve / Business tiers, up to 10+ active syncs) | Free forever tier: up to 2 active syncs, unlimited destinations, unlimited user seats, hourly sync frequency | $2.75B valuation ($100M ARR) |
+| **[Reltio Connected Data Platform](https://reltio.com)** | Cloud-native, multi-domain Master Data Management (MDM) platform delivering real-time entity resolution, graph relationships, and golden customer records at enterprise scale. | $200,000+/year (scales to $2M+/year based on golden record volume) | Time-bound industry velocity pack test drives; Identity 360 tier capped at 10,000 person-data profile records | $1.7B last private valuation ($185M ARR; acquired by SAP) |
+| **[Treasure Data](https://treasuredata.com)** | Enterprise Customer Data Cloud uniting batch and streaming ingestion, probabilistic/deterministic identity resolution, predictive AI scoring, and journey orchestration. | Five-figure to six-figure annual contracts (typically $60,000+/year based on stored profiles) | Complimentary enterprise Proof of Concept (POC) with corporate data; no self-serve 14-day trial | ~$1B valuation (~$105M–$126M est. ARR) |
+| **[Amperity](https://amperity.com)** | AI-powered enterprise CDP specializing in patented machine-learning identity resolution (`AmpID`) to stitch messy retail, hospitality, and consumer records into unified profiles. | $50,000–$200,000+/year (consumption-based "Amps" for record processing and stitching) | Sales-led enterprise demo / scoped POC only; no self-serve free trial or free tier | $1B+ valuation (~$45M est. ARR) |
+| **[Tealium AudienceStream & EventStream](https://tealium.com)** | Enterprise real-time CDP and tag/event management platform featuring patented visitor stitching, consent enforcement, and low-latency omnichannel activation. | $1,000/month ($12,000/year) base activation; $60,000–$150,000/year for EventStream + AudienceStream | 30-to-60 day structured enterprise Proof of Concept (POC) via sales; no self-serve free trial | ~$170M+ est. annual revenue (private, growth equity-backed) |
+| **[RudderStack Cloud](https://rudderstack.com)** | Warehouse-native Customer Data Platform streaming real-time behavioral events into Snowflake, Databricks, and BigQuery alongside identity stitching and Reverse ETL. | $265/month ($225/month billed annually) for Core Growth; $1,000/month for Lookout Growth | Free forever Core tier: up to 250,000 events/month, 16+ SDK sources, 200+ destinations, basic Reverse ETL | ~$300M–$550M est. valuation (~$15M–$17M est. ARR) |
+| **[mParticle](https://mparticle.com)** | Mobile-first enterprise customer data infrastructure platform providing real-time event validation, identity management (`IDSync`), and audience segmentation. | ~$156,000/year average ACV (scales to $375,000+/year based on event volume) | Sales-led custom demo / scoped POC only; no self-serve free trial or free tier | $300M acquisition valuation by Rokt (~$76M est. ARR) |
 
 
 
